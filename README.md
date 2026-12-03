@@ -1,25 +1,43 @@
-[README.md](https://github.com/user-attachments/files/35781527/README.md)
-# CleanTogether
+CleanTogether – Small Actions. Cleaner Communities.
 
-A community cleanup website prototype made with HTML, CSS and JavaScript.
+CleanTogether is a community-based platform that encourages people to report unclean public places, express interest in volunteering, and track cleanup activities.
 
-## How to run
-1. Extract the ZIP file.
-2. Open the `CleanTogether` folder.
-3. Double-click `index.html` and choose Chrome, Edge or Firefox.
-4. Try submitting a report, uploading a small image, volunteering and marking a cleanup complete.
+Project Links
 
-## Features
-- Submit a cleanup report with place, location, description and optional photo.
-- View submitted reports.
-- Register interest in a cleanup.
-- Mark a report as completed.
-- Display simple activity counts.
+Live Website: https://hithacs-rgb.github.io/CleanTogether/
 
-## Important limitations
-This is a local browser prototype. Reports and volunteer interest are saved in the browser's local storage on the laptop being used. They are not shared with other users or uploaded to a server. It does not yet include live GPS maps, user accounts, moderation or a real AI model.
+GitHub Repository: https://github.com/hithacs-rgb/CleanTogether
 
-## Files
-- `index.html`: website structure
-- `styles.css`: design and layout
-- `script.js`: website interactions and local storage
+Project Demonstration Video: https://youtu.be/697YUYI3Do8
+
+Technologies Used
+
+HTML
+
+CSS
+
+JavaScript
+
+Browser Local Storage
+
+Main Features
+
+Report unclean places.
+
+View community reports.
+
+Express volunteer interest.
+
+Mark cleanup activities as completed.
+
+View activity counters and cleaning resources.
+
+Future Scope
+
+AI-assisted image recognition.
+
+Shared online database.
+
+Live maps and notifications.
+
+Improved volunteer coordination.
