@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CleanTogether</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header><a class="brand" href="#">🌱 CleanTogether</a><nav><a href="#how">How it works</a><a href="#report">Report a spot</a><a href="#reports">Community</a></nav></header>
+<main>
+<section class="hero"><div><p class="eyebrow">A COMMUNITY CLEANUP PLATFORM</p><h1>Small actions.<br><span>Cleaner communities.</span></h1><p class="intro">Spot an unclean place? Share it with your community, bring people together and turn a small report into real action.</p><a class="btn" href="#report">Report an unclean spot</a></div><div class="art"><div class="sun"></div><div class="emoji">🌳　🧑‍🤝‍🧑<br>🌲　🌍</div><strong>Together, we can make a difference</strong></div></section>
+<section class="stats"><div><b id="reportCount">0</b><span>Community reports</span></div><div><b id="volunteerCount">0</b><span>Volunteer sign-ups</span></div><div><b id="resolvedCount">0</b><span>Cleanups completed</span></div></section>
+<section class="section" id="how"><p class="eyebrow">SIMPLE STEPS, REAL CHANGE</p><h2>How CleanTogether works</h2><div class="steps"><article><i>📸</i><h3>1. Report a spot</h3><p>Share a photo, a short description and the location of an unclean area.</p></article><article><i>📍</i><h3>2. Bring people together</h3><p>Let others see the report and find a cleanup they can take part in.</p></article><article><i>🧤</i><h3>3. Take action</h3><p>Volunteers can organise a cleanup and arrange basic supplies.</p></article></div></section>
+<section class="section pale" id="report"><p class="eyebrow">MAKE YOUR FIRST REPORT</p><h2>Found an unclean spot?</h2><p>Tell the community about it. Share only places that are safe to access.</p><form id="reportForm">
+<label>Place name or area<input id="place" required placeholder="e.g. Park entrance, Jayanagar"></label>
+<label>Location / address<input id="location" required placeholder="Area or nearby landmark"></label>
+<label>What did you notice?<textarea id="description" required rows="3" placeholder="Briefly describe the issue..."></textarea></label>
+<label>Upload a photo (optional)<input id="photo" type="file" accept="image/*"></label>
+<button class="btn" type="submit">Submit report</button><p id="message" role="status"></p></form></section>
+<section class="section" id="reports"><p class="eyebrow">LOCAL ACTION STARTS HERE</p><h2>Community reports</h2><p class="note">Demo reports are saved only in this browser on this laptop.</p><div id="reportsList" class="cards"><p class="empty">No reports yet. Be the first to report an unclean spot!</p></div></section>
+<section class="supplies"><div><p class="eyebrow">BE PREPARED</p><h2>Small supplies make a big difference.</h2><p>Cleanup organisers can plan for gloves, garbage bags, masks and safe waste disposal. Always follow local waste-handling guidance.</p></div><div class="supply">🧤　🗑️　🥽　♻️</div></section>
+</main><footer><b>🌱 CleanTogether</b><p>Cleaner places begin with people coming together.</p><small>Student project prototype · Local demo version</small></footer>
+<script src="script.js"></script></body></html>
